@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash examples/safety/destructive-guard.sh"
+          },
+          {
+            "type": "command",
+            "command": "bash examples/safety/branch-guard.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
